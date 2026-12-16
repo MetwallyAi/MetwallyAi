@@ -1,16 +1,17 @@
-## Hi there 👋
+# Metwally Al-Wessabi | متولي الوصابي
 
-<!--
-**mwessapi/mwessapi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer & AI Expert from Yemen 🇾🇪
+مهندس برمجيات وخبير ذكاء اصطناعي من اليمن
 
-Here are some ideas to get you started:
+أبني أدوات وبوتات ومواقع تساعد الطلاب وأصحاب الأعمال، وأقدم محتوى تعليميًا عن الذكاء الاصطناعي.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects | مشاريعي
+- **student-bot** — Telegram bot that monitors student service requests in real time (Python, Telethon, Flask)
+- **metwally-portfolio** — My personal portfolio website (HTML, CSS, JavaScript)
+
+## Skills | مهاراتي
+Python · JavaScript · HTML/CSS · Telegram Bots · AI Tools & Automation · Web Design
+
+## Connect | تواصل
+- Instagram: https://www.instagram.com/m_7_1_1_w
+- Telegram: https://t.me/VexoServiceBot
