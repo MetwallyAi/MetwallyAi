@@ -33,3 +33,4 @@ Prompt Engineering · AI Design · Video & Motion Graphics · Digital Content ·
 - Instagram: [@m_7_1_1_w](https://www.instagram.com/m_7_1_1_w)
 - Telegram: [VexoServiceBot](https://t.me/VexoServiceBot)
 - AI Platform: [sawwi-ai.online](https://sawwi-ai.online)
+- LinkedIn: [Metwally Al-Wessabi](https://www.linkedin.com/in/metwally-ai-271161407)
