@@ -18,7 +18,7 @@
 
 ## 🏅 Certificates | شهاداتي
 
-- **شهادة مشاركة — AI FOR GULF LLC** (الدوحة، قطر): ورشة «أساسيات كلود للعمل» حول تطبيقات Claude العملية وأتمتة المهام وكتابة المحتوى وتحليل البيانات وProjects وSkills وConnectors وArtifacts — 2026-06-30
+- **شهادة مشاركة — AI FOR GULF LLC** (الدوحة، قطر): ورشة «أساسيات كلود للعمل» حول تطبيقات Claude العملية وأتمتة المهام وكتابة المحتوى وتحليل البيانات وProjects وSkills وConnectors وArtifacts — 2026-06-30 — [✅ تحقق من الشهادة](https://credsverse.com/credentials/fc749beb-c833-461e-a033-2aa75abd9e26?preview=1)
 
 ## 🛠️ Technical Skills | مهاراتي التقنية
 
