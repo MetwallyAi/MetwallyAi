@@ -10,9 +10,8 @@
 ## 🚀 Projects | مشاريعي
 
 - **[Sawwi AI – سوّي AI](https://sawwi-ai.online)** — منصة توظيف الذكاء الاصطناعي في صناعة المحتوى والتصميم والتسويق
-- **[student-bot](https://github.com/MetwallyAi/student-bot)** — Telegram bot that monitors student service requests in real time (Python, Telethon, Flask)
-- **[video-ad-editor](https://github.com/MetwallyAi/video-ad-editor)** — Arabic AI skill that turns talking-head videos into vertical ads
-- **[metwally-portfolio](https://github.com/MetwallyAi/metwally-portfolio)** — My personal portfolio website
+- **[student-bot](https://github.com/mwessapi/student-bot)** — Telegram bot that monitors student service requests in real time (Python, Telethon, Flask)
+- **[metwally-portfolio](https://github.com/mwessapi/metwally-portfolio)** — My personal portfolio website
 - **Yemen Chat – يمن تشات** — منصة خدمات رقمية وتجارية
 - **FullNet – فول نت** — منصة خدمات إلكترونية ومنتجات رقمية
 
@@ -32,5 +31,5 @@ Prompt Engineering · AI Design · Video & Motion Graphics · Digital Content ·
 
 - Instagram: [@m_7_1_1_w](https://www.instagram.com/m_7_1_1_w)
 - Telegram: [VexoServiceBot](https://t.me/VexoServiceBot)
+- Website: [metwally-portfolio.vercel.app](https://metwally-portfolio.vercel.app)
 - AI Platform: [sawwi-ai.online](https://sawwi-ai.online)
-- LinkedIn: [Metwally Al-Wessabi](https://www.linkedin.com/in/metwally-ai-271161407)
