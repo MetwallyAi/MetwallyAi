@@ -9,11 +9,16 @@
 
 ## 🚀 Projects | مشاريعي
 
-- **[Sawwi AI – سوّي AI](https://sawwi-ai.online)** — منصة توظيف الذكاء الاصطناعي في صناعة المحتوى والتصميم والتسويق
-- **[student-bot](https://github.com/mwessapi/student-bot)** — Telegram bot that monitors student service requests in real time (Python, Telethon, Flask)
-- **[metwally-portfolio](https://github.com/mwessapi/metwally-portfolio)** — My personal portfolio website
+- **[Sawwi AI – سوّي AI](https://sawwi-ai.online)** — منصة وتطبيق ذكاء اصطناعي عربي لتصميم الصور والإعلانات والفيديو والموشن جرافيك والكاروسيل وخطط المحتوى
+- **[Sawwi App – تطبيق سوّي على Google Play](https://play.google.com/store/apps/details?id=com.sawwi.app)** — حمّل التطبيق مجانًا
+- **[student-bot](https://github.com/MetwallyAi/student-bot)** — Telegram bot that monitors student service requests in real time (Python, Telethon, Flask)
+- **[metwally-portfolio](https://github.com/MetwallyAi/metwally-portfolio)** — My personal portfolio website
 - **Yemen Chat – يمن تشات** — منصة خدمات رقمية وتجارية
 - **FullNet – فول نت** — منصة خدمات إلكترونية ومنتجات رقمية
+
+## 🏅 Certificates | شهاداتي
+
+- **شهادة مشاركة — AI FOR GULF LLC** (الدوحة، قطر): ورشة «أساسيات كلود للعمل» حول تطبيقات Claude العملية وأتمتة المهام وكتابة المحتوى وتحليل البيانات وProjects وSkills وConnectors وArtifacts — 2026-06-30
 
 ## 🛠️ Technical Skills | مهاراتي التقنية
 
@@ -31,5 +36,7 @@ Prompt Engineering · AI Design · Video & Motion Graphics · Digital Content ·
 
 - Instagram: [@m_7_1_1_w](https://www.instagram.com/m_7_1_1_w)
 - Telegram: [VexoServiceBot](https://t.me/VexoServiceBot)
+- LinkedIn: [Metwally Al-Wessabi](https://www.linkedin.com/in/metwally-ai-271161407)
+- Google Play: [Sawwi App](https://play.google.com/store/apps/details?id=com.sawwi.app)
 - Website: [metwally-portfolio.vercel.app](https://metwally-portfolio.vercel.app)
 - AI Platform: [sawwi-ai.online](https://sawwi-ai.online)
